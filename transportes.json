@@ -1,0 +1,117 @@
+{
+  "texto": "¿Tiene motor?",
+  "si": {
+    "texto": "¿Va por el aire?",
+    "si": {
+      "texto": "¿Tiene hélices arriba?",
+      "si": {
+        "texto": "Helicóptero",
+        "si": null,
+        "no": null
+      },
+      "no": {
+        "texto": "¿Lleva muchos pasajeros?",
+        "si": {
+          "texto": "Avión comercial",
+          "si": null,
+          "no": null
+        },
+        "no": {
+          "texto": "Avioneta",
+          "si": null,
+          "no": null
+        }
+      }
+    },
+    "no": {
+      "texto": "¿Va por el agua?",
+      "si": {
+        "texto": "¿Va debajo del agua?",
+        "si": {
+          "texto": "Submarino",
+          "si": null,
+          "no": null
+        },
+        "no": {
+          "texto": "¿Es muy grande?",
+          "si": {
+            "texto": "Crucero",
+            "si": null,
+            "no": null
+          },
+          "no": {
+            "texto": "Lancha",
+            "si": null,
+            "no": null
+          }
+        }
+      },
+      "no": {
+        "texto": "¿Va sobre rieles?",
+        "si": {
+          "texto": "Tren",
+          "si": null,
+          "no": null
+        },
+        "no": {
+          "texto": "¿Tiene dos ruedas?",
+          "si": {
+            "texto": "Motocicleta",
+            "si": null,
+            "no": null
+          },
+          "no": {
+            "texto": "¿Es transporte público?",
+            "si": {
+              "texto": "Autobús",
+              "si": null,
+              "no": null
+            },
+            "no": {
+              "texto": "Carro",
+              "si": null,
+              "no": null
+            }
+          }
+        }
+      }
+    }
+  },
+  "no": {
+    "texto": "¿Tiene pedales?",
+    "si": {
+      "texto": "¿Tiene dos ruedas?",
+      "si": {
+        "texto": "Bicicleta",
+        "si": null,
+        "no": null
+      },
+      "no": {
+        "texto": "Triciclo",
+        "si": null,
+        "no": null
+      }
+    },
+    "no": {
+      "texto": "¿Se usa en la nieve?",
+      "si": {
+        "texto": "Trineo",
+        "si": null,
+        "no": null
+      },
+      "no": {
+        "texto": "¿Se usa en el agua?",
+        "si": {
+          "texto": "Kayak",
+          "si": null,
+          "no": null
+        },
+        "no": {
+          "texto": "Patineta",
+          "si": null,
+          "no": null
+        }
+      }
+    }
+  }
+}

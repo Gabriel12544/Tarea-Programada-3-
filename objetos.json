@@ -1,0 +1,101 @@
+{
+  "texto": "¿Es un aparato electrónico?",
+  "si": {
+    "texto": "¿Se usa para comunicarse?",
+    "si": {
+      "texto": "¿Cabe en el bolsillo?",
+      "si": {
+        "texto": "Celular",
+        "si": null,
+        "no": null
+      },
+      "no": {
+        "texto": "Computadora",
+        "si": null,
+        "no": null
+      }
+    },
+    "no": {
+      "texto": "¿Sirve para ver programas?",
+      "si": {
+        "texto": "¿Es muy grande?",
+        "si": {
+          "texto": "Televisor",
+          "si": null,
+          "no": null
+        },
+        "no": {
+          "texto": "Tableta",
+          "si": null,
+          "no": null
+        }
+      },
+      "no": {
+        "texto": "¿Sirve para enfriar alimentos?",
+        "si": {
+          "texto": "Refrigeradora",
+          "si": null,
+          "no": null
+        },
+        "no": {
+          "texto": "Licuadora",
+          "si": null,
+          "no": null
+        }
+      }
+    }
+  },
+  "no": {
+    "texto": "¿Se usa para escribir o dibujar?",
+    "si": {
+      "texto": "¿Se puede borrar?",
+      "si": {
+        "texto": "Lápiz",
+        "si": null,
+        "no": null
+      },
+      "no": {
+        "texto": "¿Tiene tinta de bolígrafo?",
+        "si": {
+          "texto": "Lapicero",
+          "si": null,
+          "no": null
+        },
+        "no": {
+          "texto": "Marcador",
+          "si": null,
+          "no": null
+        }
+      }
+    },
+    "no": {
+      "texto": "¿Se usa para sentarse?",
+      "si": {
+        "texto": "Silla",
+        "si": null,
+        "no": null
+      },
+      "no": {
+        "texto": "¿Sirve para abrir una puerta?",
+        "si": {
+          "texto": "Llave",
+          "si": null,
+          "no": null
+        },
+        "no": {
+          "texto": "¿Sirve para leer?",
+          "si": {
+            "texto": "Libro",
+            "si": null,
+            "no": null
+          },
+          "no": {
+            "texto": "Paraguas",
+            "si": null,
+            "no": null
+          }
+        }
+      }
+    }
+  }
+}

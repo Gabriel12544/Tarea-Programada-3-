@@ -1,0 +1,109 @@
+{
+  "texto": "¿Vive en el agua?",
+  "si": {
+    "texto": "¿Es un mamífero?",
+    "si": {
+      "texto": "Delfín",
+      "si": null,
+      "no": null
+    },
+    "no": {
+      "texto": "¿Tiene tentáculos?",
+      "si": {
+        "texto": "Pulpo",
+        "si": null,
+        "no": null
+      },
+      "no": {
+        "texto": "¿Es peligroso para las personas?",
+        "si": {
+          "texto": "Tiburón",
+          "si": null,
+          "no": null
+        },
+        "no": {
+          "texto": "Pez payaso",
+          "si": null,
+          "no": null
+        }
+      }
+    }
+  },
+  "no": {
+    "texto": "¿Tiene plumas?",
+    "si": {
+      "texto": "¿Puede volar?",
+      "si": {
+        "texto": "¿Es un ave de presa?",
+        "si": {
+          "texto": "Águila",
+          "si": null,
+          "no": null
+        },
+        "no": {
+          "texto": "Loro",
+          "si": null,
+          "no": null
+        }
+      },
+      "no": {
+        "texto": "¿Vive en lugares fríos?",
+        "si": {
+          "texto": "Pingüino",
+          "si": null,
+          "no": null
+        },
+        "no": {
+          "texto": "Gallina",
+          "si": null,
+          "no": null
+        }
+      }
+    },
+    "no": {
+      "texto": "¿Es un reptil?",
+      "si": {
+        "texto": "¿Tiene caparazón?",
+        "si": {
+          "texto": "Tortuga",
+          "si": null,
+          "no": null
+        },
+        "no": {
+          "texto": "Serpiente",
+          "si": null,
+          "no": null
+        }
+      },
+      "no": {
+        "texto": "¿Es un animal doméstico?",
+        "si": {
+          "texto": "¿Maúlla?",
+          "si": {
+            "texto": "Gato",
+            "si": null,
+            "no": null
+          },
+          "no": {
+            "texto": "Perro",
+            "si": null,
+            "no": null
+          }
+        },
+        "no": {
+          "texto": "¿Tiene trompa?",
+          "si": {
+            "texto": "Elefante",
+            "si": null,
+            "no": null
+          },
+          "no": {
+            "texto": "León",
+            "si": null,
+            "no": null
+          }
+        }
+      }
+    }
+  }
+}

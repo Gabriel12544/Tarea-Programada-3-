@@ -1,0 +1,117 @@
+{
+  "texto": "¿Se juega con pelota?",
+  "si": {
+    "texto": "¿Se juega en equipo?",
+    "si": {
+      "texto": "¿Se juega con los pies?",
+      "si": {
+        "texto": "Fútbol",
+        "si": null,
+        "no": null
+      },
+      "no": {
+        "texto": "¿Se juega con un aro?",
+        "si": {
+          "texto": "Baloncesto",
+          "si": null,
+          "no": null
+        },
+        "no": {
+          "texto": "¿Hay una red en medio?",
+          "si": {
+            "texto": "Voleibol",
+            "si": null,
+            "no": null
+          },
+          "no": {
+            "texto": "Béisbol",
+            "si": null,
+            "no": null
+          }
+        }
+      }
+    },
+    "no": {
+      "texto": "¿Se usa una raqueta?",
+      "si": {
+        "texto": "¿Se juega sobre una mesa?",
+        "si": {
+          "texto": "Ping pong",
+          "si": null,
+          "no": null
+        },
+        "no": {
+          "texto": "Tenis",
+          "si": null,
+          "no": null
+        }
+      },
+      "no": {
+        "texto": "¿Se juega en un campo con hoyos?",
+        "si": {
+          "texto": "Golf",
+          "si": null,
+          "no": null
+        },
+        "no": {
+          "texto": "Billar",
+          "si": null,
+          "no": null
+        }
+      }
+    }
+  },
+  "no": {
+    "texto": "¿Se practica en el agua?",
+    "si": {
+      "texto": "¿Se compite nadando?",
+      "si": {
+        "texto": "Natación",
+        "si": null,
+        "no": null
+      },
+      "no": {
+        "texto": "¿Se usa una tabla?",
+        "si": {
+          "texto": "Surf",
+          "si": null,
+          "no": null
+        },
+        "no": {
+          "texto": "Clavados",
+          "si": null,
+          "no": null
+        }
+      }
+    },
+    "no": {
+      "texto": "¿Hay combate entre dos personas?",
+      "si": {
+        "texto": "¿Se usan guantes?",
+        "si": {
+          "texto": "Boxeo",
+          "si": null,
+          "no": null
+        },
+        "no": {
+          "texto": "Judo",
+          "si": null,
+          "no": null
+        }
+      },
+      "no": {
+        "texto": "¿Se usa una bicicleta?",
+        "si": {
+          "texto": "Ciclismo",
+          "si": null,
+          "no": null
+        },
+        "no": {
+          "texto": "Atletismo",
+          "si": null,
+          "no": null
+        }
+      }
+    }
+  }
+}

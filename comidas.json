@@ -1,0 +1,93 @@
+{
+  "texto": "¿Es dulce?",
+  "si": {
+    "texto": "¿Es frío?",
+    "si": {
+      "texto": "¿Se hace con leche?",
+      "si": {
+        "texto": "Helado",
+        "si": null,
+        "no": null
+      },
+      "no": {
+        "texto": "Paleta de frutas",
+        "si": null,
+        "no": null
+      }
+    },
+    "no": {
+      "texto": "¿Se hornea?",
+      "si": {
+        "texto": "¿Lleva chocolate?",
+        "si": {
+          "texto": "Brownie",
+          "si": null,
+          "no": null
+        },
+        "no": {
+          "texto": "Pan dulce",
+          "si": null,
+          "no": null
+        }
+      },
+      "no": {
+        "texto": "¿Es una fruta?",
+        "si": {
+          "texto": "Banano",
+          "si": null,
+          "no": null
+        },
+        "no": {
+          "texto": "Arroz con leche",
+          "si": null,
+          "no": null
+        }
+      }
+    }
+  },
+  "no": {
+    "texto": "¿Lleva carne?",
+    "si": {
+      "texto": "¿Se come en pan?",
+      "si": {
+        "texto": "Hamburguesa",
+        "si": null,
+        "no": null
+      },
+      "no": {
+        "texto": "¿Es típico de Costa Rica?",
+        "si": {
+          "texto": "Casado",
+          "si": null,
+          "no": null
+        },
+        "no": {
+          "texto": "Sushi",
+          "si": null,
+          "no": null
+        }
+      }
+    },
+    "no": {
+      "texto": "¿Es una pasta?",
+      "si": {
+        "texto": "Espagueti",
+        "si": null,
+        "no": null
+      },
+      "no": {
+        "texto": "¿Lleva queso derretido?",
+        "si": {
+          "texto": "Pizza",
+          "si": null,
+          "no": null
+        },
+        "no": {
+          "texto": "Ensalada",
+          "si": null,
+          "no": null
+        }
+      }
+    }
+  }
+}
