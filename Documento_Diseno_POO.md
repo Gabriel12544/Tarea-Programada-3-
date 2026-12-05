@@ -1,7 +1,7 @@
 # Árbol de Decisión Interactivo — Documento de diseño orientado a objetos
 
 **Curso:** Taller de Programación — Tarea programada
-**Autor(es):** [Nombre completo y carné]
+**Autor(es):** Gabriel Gómez Fallas y Saul Dorado Ureña 
 **Lenguaje / librerías:** Python 3, tkinter (ttk), json, os
 
 ## 1. Idea general
